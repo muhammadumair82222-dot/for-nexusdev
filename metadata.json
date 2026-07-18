@@ -1,0 +1,8 @@
+{
+  "name": "Remix: NexusDev",
+  "description": "Premium software development and IT solutions agency providing smart business automation, custom POS, web, mobile, and enterprise applications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
